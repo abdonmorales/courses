@@ -16,3 +16,7 @@ body.t212{font-family:"Source Sans Pro","Helvetica Neue",Helvetica,Arial,sans-se
 .t212 main h1{color:#bf5700;font-size:24px}.t212 main h2{color:#7a3700;font-size:21.6px;margin-top:1.5rem}
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px}@media(max-width:700px){.two-col{grid-template-columns:1fr}}
 .card212{background:#fff;border-radius:4px;padding:19px 24px}.alert212{background:#fff3cd;padding:14px 19px;margin:1rem 0}
+
+.site-search{position:relative;margin-left:auto}.site-search input{border-radius:4px;border:0;padding:3px 8px;font-size:13px}
+#res{position:absolute;right:0;top:100%;background:#fff;color:#212529;width:320px;z-index:20;box-shadow:0 2px 8px #0003}#res a{display:block;padding:6px 10px;color:#212529;text-decoration:none;border-bottom:1px solid #eee}#res a:hover{background:#f4f4f4}
+tr.this-week{outline:2px solid #bf5700;background:#fff3e6!important}
