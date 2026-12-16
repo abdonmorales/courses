@@ -3,3 +3,16 @@ h1,h2,h3,h4{font-family:"Source Serif Pro",Georgia,serif;font-weight:600}
 .container-lg{max-width:960px;padding-top:1.5rem;padding-bottom:2rem}
 .titleblock h1{margin-top:.5rem}.navbar-brand{font-weight:700}
 .table td,.table th{vertical-align:top}.card-link{color:inherit}.card-link:hover{text-decoration:none}.card-link .card:hover{border-color:#343a40}
+/* CS103-style (math) */
+body.t103{font-family:"Computer Modern Serif",Georgia,serif;background:#fff;color:#212529}
+.nav103{background:#444}.main103{max-width:900px}.main103 h1{color:#bf5700;font-size:2.4rem;margin:1.2rem 0}.main103 h2{font-size:1.6rem;margin-top:1.6rem}
+/* CS107-style (engineering) */
+body.t107{font-family:"Open Sans","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:13px;color:#555;background:#fcfcfc}
+.nav107{background:#bf5700}.main107{max-width:980px}.main107 h1{font-size:1.8rem;color:#444;margin:1.6rem 0 .8rem}.main107 .foot{margin-top:2rem}
+/* CS212-style (everything else) */
+body.t212{font-family:"Source Sans Pro","Helvetica Neue",Helvetica,Arial,sans-serif;background:#f4f4f4;color:#2e2d29}
+.t212 .site-header{background:#bf5700;color:#fff;padding:24px 0}.container212{max-width:864px;margin:0 auto;padding:0 16px}
+.t212 .site-header h1{font-size:24px;margin:0}.t212 .site-header h1 a{color:#fff;text-decoration:none}.t212 .site-header nav a{color:#f5deb3;margin-right:1rem;font-size:15px}
+.t212 main h1{color:#bf5700;font-size:24px}.t212 main h2{color:#7a3700;font-size:21.6px;margin-top:1.5rem}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px}@media(max-width:700px){.two-col{grid-template-columns:1fr}}
+.card212{background:#fff;border-radius:4px;padding:19px 24px}.alert212{background:#fff3cd;padding:14px 19px;margin:1rem 0}
