@@ -1,0 +1,122 @@
+\documentclass{article}
+\usepackage{amsmath}
+\usepackage{physics}
+\usepackage{graphicx}
+\usepackage{float}
+
+\title{Rolling Snowball Physics Problem - Complete Solution}
+\author{Physics Analysis}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Problem Statement}
+A spherical snowball of mass M and radius R starts from rest and rolls without slipping down a roof that makes an angle $\theta$ with the horizontal. Find the angular speed $\omega$ of the snowball after it has traveled a distance D down the sloped roof.
+
+\section{Detailed Solution}
+
+\subsection{Initial Conditions}
+We start with:
+\begin{align*}
+\text{Initial velocity: } & v_0 = 0 \\
+\text{Initial angular velocity: } & \omega_0 = 0
+\end{align*}
+
+\subsection{Conservation of Energy}
+We will use conservation of energy principle:
+\begin{equation}
+\text{Initial Energy} = \text{Final Energy}
+\end{equation}
+
+More specifically:
+\begin{equation}
+PE_i = KE_{trans} + KE_{rot}
+\end{equation}
+
+\subsection{Energy Terms}
+Let's expand each energy term:
+
+\subsubsection{Initial Potential Energy}
+The initial potential energy is given by:
+\begin{equation}
+PE_i = mgD\sin(\theta)
+\end{equation}
+where $D\sin(\theta)$ represents the vertical height change.
+
+\subsubsection{Final Kinetic Energies}
+The final translational kinetic energy:
+\begin{equation}
+KE_{trans} = \frac{1}{2}mv^2
+\end{equation}
+
+The final rotational kinetic energy:
+\begin{equation}
+KE_{rot} = \frac{1}{2}I\omega^2
+\end{equation}
+
+For a solid sphere, the moment of inertia I is:
+\begin{equation}
+I = \frac{2}{5}MR^2
+\end{equation}
+
+\subsection{Rolling Without Slipping}
+For rolling without slipping, we have the constraint:
+\begin{equation}
+v = R\omega
+\end{equation}
+
+\subsection{Complete Energy Equation}
+Now we can write our complete energy equation:
+\begin{equation}
+mgD\sin(\theta) = \frac{1}{2}mv^2 + \frac{1}{2}(\frac{2}{5}MR^2)\omega^2
+\end{equation}
+
+\subsection{Solving for Angular Velocity}
+Substitute $v = R\omega$:
+\begin{align*}
+mgD\sin(\theta) &= \frac{1}{2}m(R\omega)^2 + \frac{1}{5}MR^2\omega^2 \\
+mgD\sin(\theta) &= \frac{1}{2}mR^2\omega^2 + \frac{1}{5}MR^2\omega^2 \\
+mgD\sin(\theta) &= (\frac{5}{10} + \frac{2}{10})MR^2\omega^2 \\
+mgD\sin(\theta) &= \frac{7}{10}MR^2\omega^2
+\end{align*}
+
+Solving for $\omega$:
+\begin{equation}
+\omega^2 = \frac{10gD\sin(\theta)}{7R^2}
+\end{equation}
+
+Therefore:
+\begin{equation}
+\boxed{\omega = \sqrt{\frac{10gD\sin(\theta)}{7R^2}}}
+\end{equation}
+
+\section{Analysis of Result}
+
+\subsection{Components of the Solution}
+The factor of $\frac{7}{10}$ in the denominator comes from:
+\begin{itemize}
+    \item $\frac{1}{2}$ from translational KE ($\frac{5}{10}$)
+    \item $\frac{1}{5}$ from rotational KE ($\frac{2}{10}$)
+    \item Total: $\frac{7}{10}$
+\end{itemize}
+
+\subsection{Dependencies}
+The angular velocity depends on several parameters:
+\begin{align*}
+\omega &\propto \sqrt{D} \text{ (angular speed increases with square root of distance)} \\
+\omega &\propto \sqrt{\sin(\theta)} \text{ (steeper slopes increase angular speed)} \\
+\omega &\propto \frac{1}{R} \text{ (larger radius decreases angular speed)} \\
+\omega &\propto \sqrt{g} \text{ (proportional to square root of gravitational acceleration)}
+\end{align*}
+
+\subsection{Physical Insights}
+The equations show that:
+\begin{itemize}
+    \item Rolling motion divides energy between translational and rotational motion
+    \item The ratio of these energies is fixed for a given object (here, a solid sphere)
+    \item This division of energy results in slower acceleration than sliding without rolling would give
+\end{itemize}
+
+\end{document}
