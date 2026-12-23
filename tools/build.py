@@ -176,7 +176,8 @@ def sections_of(c):
         if not parts:
             parts.append("<p>I took the course this term.</p>")
         slug = re.sub(r"\W+", "", t["term"].lower())
-        add(slug, t["term"], t["term"], "".join(parts))
+        label = t["term"] + (" syllabus" if t.get("syllabus_only") else "")
+        add(slug, label, label, "".join(parts))
 
     add("schedule", "Calendar", "Calendar", schedule_of(c) if c.get("schedule_head") else "")
     add("assignments", "Assignments", "Assignments", ul([e(a) for a in c["assignments"]]) if c.get("assignments") else "")
@@ -342,7 +343,7 @@ def archive_page():
     main = ('<div class="title"><h1>Earlier courses</h1><p class="when">Fall 2023 to Spring 2026</p></div>')
     terms = []
     for c in EARLIER:
-        for t in [x["term"] for x in c.get("terms", [])] or [c["term"]]:
+        for t in [x["term"] for x in c.get("terms", []) if not x.get("syllabus_only")] or [c["term"]]:
             if t not in terms:
                 terms.append(t)
     order = {"Spring": 1, "Summer": 2, "Fall": 3}
@@ -350,13 +351,14 @@ def archive_page():
     for term in terms:
         main += f"<h2>{term}</h2>"
         for c in EARLIER:
-            listed = {x["term"]: x for x in c.get("terms", [])}
+            listed = {x["term"]: x for x in c.get("terms", []) if not x.get("syllabus_only")}
             if term in listed:
                 info = " · ".join(v for k, v in listed[term]["meta"] if k in ("Instructor", "Meets"))
                 main += course_card(c, info)
             elif c["term"] == term:
                 main += course_card(c)
-    main += "<h2>Other courses (term not confirmed)</h2>" + "".join(course_card(c, instructor(c)) for c in OTHER)
+    if OTHER:
+        main += "<h2>Other courses (term not confirmed)</h2>" + "".join(course_card(c, instructor(c)) for c in OTHER)
     return top_page("archive", "Earlier courses | Abdon Morales", main)
 
 
