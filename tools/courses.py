@@ -334,11 +334,12 @@ EARLIER = [
          files="eco304l-files"),
     dict(page="la101m", code="LA 101M", title="Liberal Arts to Career", layout="t212", term="Spring 2024",
          about="A one-hour course on moving from a liberal arts degree into a career.",
+         terms=[dict(term="Spring 2024", meta=[("Meets", "Tuesdays 3:30–5:00 PM")])],
          topics=["CliftonStrengths assessment", "Informational interviews", "LinkedIn and professional online presence", "Career fair"]),
     dict(page="m408c", code="M 408C", title="Differential and Integral Calculus", layout="t103", term="Spring 2024",
          about="Calculus of one variable: limits, continuity, differentiation, the mean value theorem, integration, the "
                "fundamental theorem of calculus and transcendental functions.",
-         terms=[dict(term="Spring 2024", meta=[]),
+         terms=[dict(term="Spring 2024", meta=[("Meets", "TTh 2:00–3:30 PM, with a Monday and Wednesday section")]),
                 dict(term="Fall 2023", syllabus_only=True, meta=[("Instructor", "Dr. Eric Staron"), ("Meets", "TTh 12:30–1:45 PM, PMA 4.102, with MW discussion")],
                      books=["Stewart, <i>Calculus: Early Transcendentals</i>, 9th ed."],
                      schedule_head=["Week of", "Sections and topics"],
