@@ -11,7 +11,7 @@ MATERIAL_NOTE = "Blank problem sets, practice problems and notes. No answer keys
 
 FALL26 = [
     dict(
-        page="geo320s", code="GEO 320S", title="Introduction to Atmospheric Science", layout="t212",
+        page="geo320s", files="geo320s-files", code="GEO 320S", title="Introduction to Atmospheric Science", layout="t212",
         term="Fall 2026", meets="MW 9:30–11:00 AM", room="JGB 3.222",
         about="Atmospheric radiation, circulation systems, thermodynamics, and cloud and precipitation "
               "processes, with applications to tornadoes, hurricanes and weather systems.",
@@ -142,7 +142,7 @@ SUMMER26 = [
 
 # Earlier terms, newest first. A course taken twice has two entries in "terms".
 EARLIER = [
-    dict(page="m325k", code="M 325K", title="Discrete Mathematics", layout="t103", term="Spring 2026",
+    dict(page="m325k", files="m325k-files", code="M 325K", title="Discrete Mathematics", layout="t103", term="Spring 2026",
          about="The first course that emphasizes understanding and writing proofs: logic and set theory, functions and "
                "relations, number theory, recursion and induction, counting and graph theory.",
          prereq="M 408D, 408L or 408S",
@@ -157,7 +157,7 @@ EARLIER = [
                             ["11", "6.1–6.2"], ["12", "6.3–6.4"], ["13", "Chapters 7 and 9"], ["14", "Review"], ["15", "Final exam"]]),
              dict(term="Fall 2024", syllabus_only=True, meta=[("Instructor", "Nicolas Reyes"), ("Meets", "TTh 2:00–3:15 PM, PMA 5.124")]),
          ]),
-    dict(page="sds321", code="SDS 321", title="Introduction to Probability and Statistics", layout="t109", term="Fall 2024",
+    dict(page="sds321", files="sds321-files", code="SDS 321", title="Introduction to Probability and Statistics", layout="t109", term="Fall 2024",
          about="Probability theory (discrete and continuous random variables, multiple random variables, limit theorems "
                "and counting) followed by classical statistical inference: estimation, hypothesis tests and confidence intervals.",
          terms=[
@@ -173,7 +173,7 @@ EARLIER = [
                             ["Mar 23 – Apr 3", "Sampling distributions and confidence intervals"], ["Apr 6–13", "Hypothesis tests and maximum likelihood"],
                             ["Apr 15–20", "Simple linear regression"]]),
          ]),
-    dict(page="ece306", code="ECE 306", title="Introduction to Computing", layout="t107", term="Spring 2026",
+    dict(page="ece306", files="ece306-files", code="ECE 306", title="Introduction to Computing", layout="t107", term="Spring 2026",
          about="Bits and operations on bits, number formats, arithmetic and logic, digital logic and the von Neumann model; "
                "machine and assembly language programming, the assembler, device I/O, subroutines, traps and stacks.",
          terms=[dict(term="Spring 2026", meta=[("Instructor", "Dr. Nina Telang"), ("Meets", "MW 3:00–4:30 PM, PHR 2.110"), ("Lab", "Friday 9:00–10:00 AM, ECJ 1.304")],
@@ -194,14 +194,14 @@ EARLIER = [
                                ["11", "TRAPs; Midterm 2", "9.1–9.3"], ["12", "I/O, interrupts", "9.4–9.5"],
                                ["13", "Interrupt-driven I/O, stack calculator", "10.1–10.3"],
                                ["14", "Stack calculator, lab checkout", ""], ["15", "Review", ""]])]),
-    dict(page="cs329e", code="CS 329E", title="Elements of Mobile Computing", layout="t212", term="Spring 2026",
+    dict(page="cs329e", files="cs329e-files", code="CS 329E", title="Elements of Mobile Computing", layout="t212", term="Spring 2026",
          about="An overview of mobile computing with an emphasis on building applications for iOS in Swift with Xcode.",
          terms=[dict(term="Spring 2026", meta=[("Instructor", "William Bulko"), ("Meets", "MWF 10:00–11:00 AM, GDC 5.302")],
                      books=["No required textbook. Development requires a Mac."],
                      grading=[("Ten programming assignments", "700 of 1000 points"), ("Semester project (two parts)", "300 of 1000 points")])],
          topics=["Challenges of software for mobile devices", "Swift and Xcode", "Interfaces with storyboards, programmatic UI and SwiftUI",
                  "Camera, motion, location and gesture frameworks", "Firebase and Core Data", "A semester programming project"]),
-    dict(page="eco420s-fall2025", code="ECO 420S", title="Mathematical Intermediate Microeconomics", layout="t212", term="Fall 2025 and Spring 2026",
+    dict(page="eco420s-fall2025", files="eco420s-fall2025-files", code="ECO 420S", title="Mathematical Intermediate Microeconomics", layout="t212", term="Fall 2025 and Spring 2026",
          about="Game-theoretic and neoclassical price theory with the optimization and comparative statics behind them.",
          terms=[dict(term="Fall 2025", meta=[("Instructor", "Maxwell B. Stinchcombe"), ("Meets", "MW 9:00–11:30 AM, WEL 1.308")],
                      books=["Nicholson and Snyder, <i>Microeconomic Theory</i>, 11th ed.", "Sydsæter, Hammond and Strøm, <i>Mathematics for Economic Analysis</i>, 4th ed."],
@@ -210,13 +210,13 @@ EARLIER = [
                      books=["Nicholson and Snyder, <i>Microeconomic Theory</i>, 11th ed.", "Sydsæter, Hammond and Strøm, <i>Mathematics for Economic Analysis</i>, 4th ed.", "Stewart, <i>Calculus: Early Transcendentals</i>"],
                      grading=[("Readiness Check", "10%"), ("Weekly assignments", "10%"), ("Midterm 1", "20%"), ("Midterm 2", "20%"), ("Final exam", "40%")],
                      key=[("Feb 11", "Midterm 1"), ("Mar 23", "Midterm 2")])]),
-    dict(page="eco441k", code="ECO 441K", title="Introduction to Econometrics", layout="t212", term="Fall 2025",
+    dict(page="eco441k", files="eco441k-files", code="ECO 441K", title="Introduction to Econometrics", layout="t212", term="Fall 2025",
          about="The main econometric models and estimation methods used in economics and business, the statistical theory "
                "behind them, and an independent empirical research project in the lab.",
          terms=[dict(term="Fall 2025", meta=[("Instructor", "Prof. Daniel Ackerberg"), ("Meets", "TTh 9:30–11:00 AM, GDC 2.216"), ("Lab", "Fridays 1:00–2:00 PM, JGB 2.324 (Prof. Helen Schneider)")],
                      books=["Wooldridge, <i>Introductory Econometrics: A Modern Approach</i>, 7th or 8th ed.", "Software: Stata"],
                      grading=[("Lecture component", "65%"), ("Lab component", "35%")])]),
-    dict(page="phy303l", code="PHY 303L", title="Engineering Physics II", layout="t212", term="Fall 2025",
+    dict(page="phy303l", files="phy303l-files", code="PHY 303L", title="Engineering Physics II", layout="t212", term="Fall 2025",
          about="A calculus-based introduction to electricity and magnetism for engineering students: electric and magnetic forces and fields, circuits, electromagnetic waves and optics.",
          staff=[('Prof. Aaron Zimmerman', 'Instructor', 'Office WEL 4.232J · aaron.zimmerman@utexas.edu · Office hours Mon 3–4 PM, WEL 4.232G'), ('Pablo Espinosa Argaiz', 'Teaching assistant', 'pe4388@my.utexas.edu · Office hours Wed 4:00–5:30 PM, WEL 4.232G'), ('Ira Ronayne', 'Learning assistant', 'iraronayne@utexas.edu · Office hours Tue 11 AM–12 PM and Fri 9–10 AM, WEL 4.232G'), ('Daisy Attaway', 'Learning assistant', 'daisy.attaway@austin.utexas.edu · Office hours Tue 5–6 PM, PMA 5.218, and Wed 10–11 AM, WEL 4.232G')],
          terms=[dict(term="Fall 2025",
@@ -261,7 +261,7 @@ EARLIER = [
          terms=[dict(term="Summer 2025", meta=[("Instructor", "John Meth"), ("Meets", "MWF 10:00–11:30 AM, ECJ 1.202")],
                      books=["Braun, <i>Differential Equations and Their Applications</i>, 4th ed."])],
          files="m427j-files"),
-    dict(page="ece422c", code="ECE 422C", title="Software Design and Implementation II", layout="t107", term="Spring 2025",
+    dict(page="ece422c", files="ece422c-files", code="ECE 422C", title="Software Design and Implementation II", layout="t107", term="Spring 2025",
          about="Good software development practice in Java: abstraction, test-driven development, object-oriented design, "
                "abstract data types, generics, data structures, exceptions, algorithm analysis and parallelism.",
          prereq="CS 312 or ECE 312",
@@ -287,12 +287,12 @@ EARLIER = [
                 dict(term="Fall 2024", meta=[("Instructor", "Dr. Theresa Martines"), ("Meets", "MWF 10:00 AM, RLP 0.130")],
                      books=["Stewart, <i>Calculus: Early Transcendentals</i>, 9th ed. Four-function calculators only."],
                      grading=[("Homework", "10%"), ("Quizzes and in-class work", "15%"), ("Two exams", "50%"), ("Final exam", "25%")])]),
-    dict(page="e316n", code="E 316N", title="World Literature: Global Literature and Culture", layout="t212", term="Spring 2025",
+    dict(page="e316n", files="e316n-files", code="E 316N", title="World Literature: Global Literature and Culture", layout="t212", term="Spring 2025",
          about="Masterpieces of world literature, read for their historical, generic and thematic connections, asking "
                "what makes a self or an individual.",
          terms=[dict(term="Spring 2025", meta=[("Instructor", "Dr. E.M. Richmond-Garza"), ("Meets", "TTh 9:30–11:00 AM, WCP 1.402")],
                      grading=[("Short essay", "20%"), ("Prospectus", "10%"), ("Video assignment", "30%"), ("Travelogues", "30%"), ("Attendance and participation", "10%")])]),
-    dict(page="mus307", code="MUS 307", title="Jazz Appreciation", layout="t212", term="Spring 2025",
+    dict(page="mus307", files="mus307-files", code="MUS 307", title="Jazz Appreciation", layout="t212", term="Spring 2025",
          about="An introduction to the jazz idiom, emphasizing listening skills and the critical thinking and writing needed to comment intelligently about music and its place in society. Carries the cultural diversity in the United States flag.",
          staff=[('Dr. Mike Sailors', 'Instructor, Assistant Professor of Practice', 'onlinemus307@austin.utexas.edu · Office hours Mon 4 PM on Zoom or by appointment · www.mikesailors.com'), ('Rachel Spencer', 'Lead teaching assistant', 'onlinemus307@austin.utexas.edu · Office hours Wed 2 PM on Zoom · www.rachelspencermusic.com')],
          terms=[dict(term="Spring 2025",
@@ -311,7 +311,7 @@ EARLIER = [
          topics=["Measurements", "Mean, standard deviation and random uncertainty", "Comparisons and t-scores",
                  "Propagation of uncertainty", "Weighted averages"],
          files="phy105m-files"),
-    dict(page="cs314", code="CS 314", title="Data Structures", layout="t212", term="Fall 2024",
+    dict(page="cs314", files="cs314-files", code="CS 314", title="Data Structures", layout="t212", term="Fall 2024",
          about="Specifications, unit testing and debugging; building and using the standard data structures; algorithm "
                "analysis and reasoning with assertions and invariants."),
     dict(page="cs309", code="CS 309", title="AI Literacy: Essentials of AI", layout="t212", term="Fall 2024",
@@ -366,7 +366,7 @@ EARLIER = [
                "and inflation; fiscal and monetary policy.",
          terms=[dict(term="Spring 2024", meta=[("Instructor", "Wayne Geerling"), ("Meets", "TTh, JES A121A")])],
          files="eco304l-files"),
-    dict(page="la101m", code="LA 101M", title="Liberal Arts to Career", layout="t212", term="Spring 2024",
+    dict(page="la101m", files="la101m-files", code="LA 101M", title="Liberal Arts to Career", layout="t212", term="Spring 2024",
          about="A course on identifying your strengths as a liberal arts major and running a job or internship search from beginning to end: resumes, cover letters, professional online presence, networking and interviewing.",
          staff=[('Caitlin von Liski', 'Instructor', 'c.vonliski@austin.utexas.edu · (512) 471-7900 · Office hours by appointment')],
          terms=[dict(term="Spring 2024",
