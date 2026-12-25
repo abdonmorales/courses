@@ -233,7 +233,10 @@ EARLIER = [
     dict(page="m427l", code="M 427L", title="Advanced Calculus for Applications II", layout="t103", term="Summer 2025",
          about="Matrices, vector analysis and the calculus of several variables: gradient, divergence and curl, multiple "
                "integrals and chain rules, length and area, line and surface integrals, and Green's theorem.",
-         prereq="M 408D, 408L or 408S", materials="files/m427l", files="m427l-files"),
+         prereq="M 408D, 408L or 408S", terms=[dict(term="Summer 2025", meta=[("Instructor", "Dr. Alex Macedo")])],
+         topics=["Curves and surfaces in two and three dimensions", "Matrices, inner products and the cross product",
+                 "Limits, derivatives and integrals of scalar and vector-valued functions", "Stokes's theorem"],
+         materials="files/m427l", files="m427l-files"),
     dict(page="m427j", code="M 427J", title="Differential Equations with Linear Algebra", layout="t103", term="Summer 2025",
          about="Ordinary differential equations, vector spaces, linear operators and eigenvalues, systems of linear "
                "differential equations, and an introduction to partial differential equations and Fourier series.",
